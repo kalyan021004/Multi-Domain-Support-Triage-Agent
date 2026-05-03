@@ -21,7 +21,7 @@ To keep the test active indefinitely, clear these fields by clicking the clear i
 
 
 If the test has an expiration set, adjust these settings to enable new invitations.",screen,Replied,product_issue
-site is down & none of the pages are accessible,,None,Escalate to a human,,Escalated,bug
+site is down & none of the pages are accessible,,,Escalate to a human,,Escalated,bug
 "I'm noticing that you all have many default versions of roles. (e.g. front end developer for react, angular, vue.js, etc.) What do you consider best practice 
 for when to create a new test versus create a variant of the test? What are the advantages and disadvantages of using variants?","When should I create a variant versus
  have a different test?",HackerRank,"Hi,
